@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site Viewer</title>
+<link rel="stylesheet" href="/__vp__/ui/viewer.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand"><span class="mark"></span><b>Site Viewer</b></div>
+
+  <div class="addr">
+    <select id="pages" title="Pages found in the site"></select>
+    <input id="url" type="text" spellcheck="false" title="Page path (press Enter to open it)">
+    <button id="reload" class="icon" title="Reload all views (R)">&#10227;</button>
+  </div>
+
+  <div class="tools">
+    <label class="tg" title="Scrolling one view scrolls the others too. Hold Alt to scroll only the view under the pointer."><input type="checkbox" id="opt-scroll" checked><span>scroll</span></label>
+    <label class="tg" title="A link clicked in one view opens the same page in all of them"><input type="checkbox" id="opt-nav" checked><span>link</span></label>
+    <label class="tg" title="Reload automatically when you save a file"><input type="checkbox" id="opt-live" checked><span>live</span></label>
+    <label class="tg" title="Emulate touch and a mobile user agent in small views"><input type="checkbox" id="opt-touch" checked><span>touch</span></label>
+
+    <select id="zoom" title="View zoom">
+      <option value="fit">Fit</option>
+      <option value="1">100%</option>
+      <option value="0.75">75%</option>
+      <option value="0.5">50%</option>
+      <option value="0.33">33%</option>
+    </select>
+
+    <select id="layout" title="Ready-made layouts">
+      <option value="">Preset&hellip;</option>
+      <option value="mobile-desktop">Mobile + Desktop</option>
+      <option value="mobile-tablet-desktop">Mobile + Tablet + Desktop</option>
+      <option value="mobile-only">Mobile only</option>
+      <option value="desktop-only">Desktop only</option>
+      <option value="breakpoints">Breakpoints 360 / 768 / 1024 / 1440</option>
+    </select>
+
+    <button id="add" title="Add a view (A)">+ view</button>
+  </div>
+</header>
+
+<main id="canvas"></main>
+<div id="toast"></div>
+
+<script src="/__vp__/ui/viewer.js"></script>
+</body>
+</html>
